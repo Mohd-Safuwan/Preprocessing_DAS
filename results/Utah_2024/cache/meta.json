@@ -1,0 +1,55 @@
+{
+  "key": "Utah_2024",
+  "title": "Utah FORGE April 2024",
+  "application": "Geothermal / subsurface microseismic monitoring",
+  "task": "Microseismic event vs. background noise",
+  "task_type": "binary",
+  "native_fs": 4000.0,
+  "cache_fs": 1000.0,
+  "n_channels": 256,
+  "win_sec": 1.0,
+  "hop_sec": 1.0,
+  "dx_m": 1.02,
+  "ch_step": 5,
+  "classes": [
+    "noise",
+    "microseismic"
+  ],
+  "bandpass": [
+    10.0,
+    400.0
+  ],
+  "median_kernel_ms": 3.0,
+  "wavelet": "db4",
+  "wavelet_level": 4,
+  "image_shape": [
+    128,
+    256
+  ],
+  "spatial": true,
+  "max_windows": 4000,
+  "max_per_class": 1500,
+  "group_field": "group_id",
+  "session_field": "session_id",
+  "location_field": "location_id",
+  "has_time": true,
+  "has_session": true,
+  "has_location": false,
+  "event_classes": [
+    "microseismic"
+  ],
+  "background_classes": [
+    "noise"
+  ],
+  "notes": "SEG-Y is little-endian; parsed with a manual reader. Event files carry 500 ms of pre-event context (pre0500ms). Group id = event id for events and parent continuous recording for noise segments.",
+  "win_samples": 1000,
+  "n_classes": 2,
+  "aperture_m": 1305.6,
+  "n_windows": 3000,
+  "window_shape": [
+    256,
+    1000
+  ],
+  "built_with": "das_bench.cache.WindowWriter",
+  "segmentation_rule": "Released 1.0 s cut-outs used as-is (events carry 500 ms pre-event context). Full 1496-channel aperture uniformly decimated to 256 channels; 4 kHz -> 1 kHz anti-aliased ingest decimation."
+}

@@ -1,0 +1,58 @@
+{
+  "key": "Brienz",
+  "title": "Brienz rock-slope DAS",
+  "application": "Rock-slope failure and natural hazards",
+  "task": "Four-class event classification (class 2 = rockfall)",
+  "task_type": "multiclass",
+  "native_fs": 20.0,
+  "cache_fs": 20.0,
+  "n_channels": 512,
+  "win_sec": 25.6,
+  "hop_sec": 20.48,
+  "dx_m": 4.0,
+  "ch_step": 1,
+  "classes": [
+    "class0",
+    "class1",
+    "rockfall",
+    "class3"
+  ],
+  "bandpass": [
+    1.0,
+    9.0
+  ],
+  "median_kernel_ms": 150.0,
+  "wavelet": "db4",
+  "wavelet_level": 3,
+  "image_shape": [
+    128,
+    256
+  ],
+  "spatial": true,
+  "max_windows": 2000,
+  "max_per_class": null,
+  "group_field": "group_id",
+  "session_field": "session_id",
+  "location_field": "location_id",
+  "has_time": true,
+  "has_session": true,
+  "has_location": false,
+  "event_classes": [
+    "rockfall"
+  ],
+  "background_classes": [
+    "class0"
+  ],
+  "notes": "Segment grid is inherited from the original study and frozen: 512 samples (25.6 s) with a 409.6-sample (20.48 s) hop starting 2023-05-16 12:50:00 UTC, channels 200-711 (800-2844 m). Class 2 is the rockfall class validated against radar in the source publication. Group id = calendar day, session id = calendar day, so nothing from one acquisition day is split.",
+  "win_samples": 512,
+  "n_classes": 4,
+  "aperture_m": 2048.0,
+  "n_windows": 1491,
+  "window_shape": [
+    512,
+    512
+  ],
+  "built_with": "das_bench.cache.WindowWriter",
+  "n_labels_without_raw": 0,
+  "segmentation_rule": "Inherited segment grid: 512 samples (25.6 s) with a 409.6-sample (20.48 s) hop from 2023-05-16 12:50:00 UTC, channels 200-711 (800-2844 m), native 20 Hz kept. Group id = calendar day."
+}

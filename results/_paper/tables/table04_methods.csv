@@ -1,0 +1,16 @@
+category,code,method,parameters
+Filtering,F0,Raw (frozen ingest conditioning only),
+Filtering,F1,Domain-specific bandpass,Utah_2024: 10-400 Hz; DAS_10: 50-2000 Hz; Brno: 5-400 Hz; Xiamen: 20-1500 Hz; Brienz: 1-9 Hz; Fin_Whale: 14-30 Hz
+Filtering,F2,Median filtering / despiking,kernel: Utah_2024 3 ms; DAS_10 1 ms; Brno 3 ms; Xiamen 1 ms; Brienz 150 ms; Fin_Whale 50 ms
+Filtering,F3,Wavelet denoising,wavelet: Utah_2024 db4 L4; DAS_10 db6 L5; Brno db4 L4; Xiamen db6 L5; Brienz db4 L3; Fin_Whale db4 L3
+Filtering,F4,Bandpass + wavelet denoising,Utah_2024: 10-400 Hz; DAS_10: 50-2000 Hz; Brno: 5-400 Hz; Xiamen: 20-1500 Hz; Brienz: 1-9 Hz; Fin_Whale: 14-30 Hz
+Normalization,N0,No normalization,
+Normalization,N1,Training-global z-score,fitted on training partition only
+Normalization,N2,Record-wise z-score,per record
+Normalization,N3,Channel-wise temporal z-score,"per record, per channel"
+Normalization,N4,Robust median/MAD scaling (record-wise),per record
+Normalization,N5,Min-max scaling (record-wise),per record
+Representation,R1,Multichannel 1-D signal,"output (<=32, <=1024)"
+Representation,R2,2-D time-channel image,"output (128, 256)"
+Representation,R3,Short-time Fourier transform,"output (128, 256)"
+Representation,R4,Continuous wavelet transform,"output (128, 256)"

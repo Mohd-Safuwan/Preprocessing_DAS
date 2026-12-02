@@ -1,0 +1,50 @@
+{
+  "Utah_2024": {
+    "n_files": 5866,
+    "n_unreadable": 0,
+    "n_empty": 0,
+    "n_duplicate_names": 0,
+    "n_same_class_and_size": 5864,
+    "errors": []
+  },
+  "DAS_10": {
+    "n_files": 2000,
+    "n_unreadable": 0,
+    "n_empty": 0,
+    "n_duplicate_names": 0,
+    "n_same_class_and_size": 1990,
+    "errors": []
+  },
+  "Brno": {
+    "n_files": 16,
+    "n_unreadable": 0,
+    "n_empty": 0,
+    "n_duplicate_names": 0,
+    "n_same_class_and_size": 0,
+    "errors": []
+  },
+  "Xiamen": {
+    "n_files": 716,
+    "n_unreadable": 0,
+    "n_empty": 0,
+    "n_duplicate_names": 0,
+    "n_same_class_and_size": 275,
+    "errors": []
+  },
+  "Brienz": {
+    "n_files": 12873,
+    "n_unreadable": 0,
+    "n_empty": 0,
+    "n_duplicate_names": 0,
+    "n_same_class_and_size": 12872,
+    "errors": []
+  },
+  "Fin_Whale": {
+    "n_files": 3,
+    "n_unreadable": 0,
+    "n_empty": 0,
+    "n_duplicate_names": 0,
+    "n_same_class_and_size": 0,
+    "errors": []
+  }
+}

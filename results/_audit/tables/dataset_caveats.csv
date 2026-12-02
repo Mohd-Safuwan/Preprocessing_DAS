@@ -1,0 +1,7 @@
+dataset,n_groups,n_windows,pipeline_score_span,n_caveats,caveats
+Utah_2024,2064,3000,0.0121,2,near-saturated: spread across all 30 pipelines is only 0.012 | amplitude-dominated: a plain RMS threshold reaches AUC 0.987
+DAS_10,2000,10000,0.4568,1,no timestamps: temporal and cross-session protocols not evaluable
+Brno,611,1460,0.4089,0,
+Xiamen,252,3464,0.3291,2,"single channel: N3 is identical to N2 and R2 is a frame-stacked pseudo-image, not a true time-channel image | no timestamps: temporal and cross-session protocols not evaluable"
+Brienz,20,1491,0.9067,1,only 20 independent groups - cluster bootstrap intervals are wide and cross-session results rest on few units
+Fin_Whale,84,805,0.5406,0,

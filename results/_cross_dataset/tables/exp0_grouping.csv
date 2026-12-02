@@ -1,0 +1,7 @@
+dataset,group_meaning,n_groups,n_sessions,n_locations,temporal_split,cross_session,cross_location
+Utah_2024,event id (events) / parent continuous recording (noise),3574,15,1,True,True,False
+DAS_10,source clip,2000,10,1,False,False,False
+Brno,annotated event instance (one polyline in the sidecar JSON),16,16,12,True,True,True
+Xiamen,source file,716,6,1,False,False,False
+Brienz,calendar day,46,46,1,True,True,False
+Fin_Whale,deployment x file x aperture position,3,3,3,True,True,True

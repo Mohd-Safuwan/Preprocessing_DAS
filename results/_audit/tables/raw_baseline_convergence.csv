@@ -1,0 +1,25 @@
+dataset,model,raw_score,chance_floor,at_or_below_floor,best_other_probe,ratio_to_best_probe,spread_across_probes,suspected_non_convergence,floor_definition
+Utah_2024,cnn1d,0.9985,0.5,False,0.9998,0.999,0.1628,False,AUPRC of a random ranker (= positive prevalence)
+Utah_2024,cnn2d,0.9998,0.5,False,0.9998,1.0,0.1628,False,AUPRC of a random ranker (= positive prevalence)
+Utah_2024,snn,0.9847,0.5,False,0.9998,0.985,0.1628,False,AUPRC of a random ranker (= positive prevalence)
+Utah_2024,tree,0.837,0.5,False,0.9998,0.837,0.1628,False,AUPRC of a random ranker (= positive prevalence)
+DAS_10,cnn1d,0.4565,0.0182,False,0.4565,1.0,0.2688,False,macro-F1 of a majority-only classifier
+DAS_10,cnn2d,0.3317,0.0182,False,0.4565,0.727,0.2688,False,macro-F1 of a majority-only classifier
+DAS_10,snn,0.2683,0.0182,False,0.4565,0.588,0.2688,False,macro-F1 of a majority-only classifier
+DAS_10,tree,0.1877,0.0182,False,0.4565,0.411,0.2688,False,macro-F1 of a majority-only classifier
+Brno,cnn1d,0.2395,0.051,False,0.6633,0.361,0.5658,False,macro-F1 of a majority-only classifier
+Brno,cnn2d,0.6633,0.051,False,0.6633,1.0,0.5658,False,macro-F1 of a majority-only classifier
+Brno,snn,0.0975,0.051,False,0.6633,0.147,0.5658,True,macro-F1 of a majority-only classifier
+Brno,tree,0.3535,0.051,False,0.6633,0.533,0.5658,False,macro-F1 of a majority-only classifier
+Xiamen,cnn1d,0.8439,0.1007,False,0.8939,0.944,0.383,False,macro-F1 of a majority-only classifier
+Xiamen,cnn2d,0.8939,0.1007,False,0.8939,1.0,0.383,False,macro-F1 of a majority-only classifier
+Xiamen,snn,0.5109,0.1007,False,0.8939,0.572,0.383,False,macro-F1 of a majority-only classifier
+Xiamen,tree,0.5939,0.1007,False,0.8939,0.664,0.383,False,macro-F1 of a majority-only classifier
+Brienz,cnn1d,0.7759,0.1735,False,0.7759,1.0,0.6815,False,macro-F1 of a majority-only classifier
+Brienz,cnn2d,0.1135,0.1735,True,0.7759,0.146,0.6815,True,macro-F1 of a majority-only classifier
+Brienz,snn,0.0944,0.1735,True,0.7759,0.122,0.6815,True,macro-F1 of a majority-only classifier
+Brienz,tree,0.4008,0.1735,False,0.7759,0.516,0.6815,False,macro-F1 of a majority-only classifier
+Fin_Whale,cnn1d,0.2977,0.2,False,0.4984,0.597,0.2007,False,AUPRC of a random ranker (= positive prevalence)
+Fin_Whale,cnn2d,0.4984,0.2,False,0.4984,1.0,0.2007,False,AUPRC of a random ranker (= positive prevalence)
+Fin_Whale,snn,0.4666,0.2,False,0.4984,0.936,0.2007,False,AUPRC of a random ranker (= positive prevalence)
+Fin_Whale,tree,0.4036,0.2,False,0.4984,0.81,0.2007,False,AUPRC of a random ranker (= positive prevalence)

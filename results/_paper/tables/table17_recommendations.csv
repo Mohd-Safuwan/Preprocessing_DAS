@@ -1,0 +1,7 @@
+dataset,application,recommended_pipeline,recommended_representation,score,gain_over_raw,most_robust_pipeline,cost_s_per_window,bandpass_hz,window_s,n_channels
+Utah_2024,Geothermal / subsurface microseismic monitoring,F0|N3,R1,1.0,0.0002,F0|N0,0.005288,10-400,1.0,256
+DAS_10,Environmental sound sensing,F0|N3,R3,0.6562,0.2929,F0|N0,0.001498,50-2000,1.0,10
+Brno,Intrusion and perimeter security,F2|N3,R2,0.7475,0.0588,F2|N3,0.016156,5-400,2.0,128
+Xiamen,Railway and transportation monitoring,F0|N1,R1,0.9899,0.0141,F0|N4,0.000932,20-1500,2.0,1
+Brienz,Rock-slope failure and natural hazards,F0|N2,R2,0.954,0.8037,F0|N0,0.004936,1-9,25.6,512
+Fin_Whale,Marine bioacoustics,F4|N3,R2,0.9595,0.5047,F0|N0,0.010023,14-30,5.0,256

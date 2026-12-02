@@ -1,0 +1,7 @@
+dataset,n_arms,winning_arm_by_model,n_distinct_winners,all_models_agree,models_where_preproc_beats_raw,n_models
+Utah_2024,4,"{'cnn1d': 'best_filter_norm', 'cnn2d': 'raw_baseline', 'snn': 'best_filter_norm', 'tree': 'best_representation'}",3,False,3,4
+DAS_10,4,"{'cnn1d': 'best_filter_norm', 'cnn2d': 'best_representation', 'snn': 'best_representation', 'tree': 'best_representation'}",2,False,4,4
+Brno,2,"{'cnn1d': 'best_filter_norm', 'cnn2d': 'raw_baseline', 'snn': 'best_filter_norm', 'tree': 'raw_baseline'}",2,False,2,4
+Xiamen,4,"{'cnn1d': 'stable_cross_dataset', 'cnn2d': 'best_filter_norm', 'snn': 'best_representation', 'tree': 'best_representation'}",3,False,4,4
+Brienz,3,"{'cnn1d': 'stable_cross_dataset', 'cnn2d': 'best_filter_norm', 'snn': 'best_filter_norm', 'tree': 'best_filter_norm'}",2,False,4,4
+Fin_Whale,3,"{'cnn1d': 'stable_cross_dataset', 'cnn2d': 'best_filter_norm', 'snn': 'stable_cross_dataset', 'tree': 'raw_baseline'}",3,False,3,4

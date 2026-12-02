@@ -1,0 +1,7 @@
+dataset,amplitude_only_auc,rms_ratio,verdict
+Utah_2024,0.9873,4.05,amplitude-dominated
+DAS_10,,1.91,not amplitude-separable
+Brno,,1.13,not amplitude-separable
+Xiamen,,12.67,not amplitude-separable
+Brienz,,2.61,not amplitude-separable
+Fin_Whale,0.379,1.21,not amplitude-separable

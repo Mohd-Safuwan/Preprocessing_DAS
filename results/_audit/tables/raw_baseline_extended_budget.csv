@@ -1,0 +1,4 @@
+dataset,model,extended_score,best_epoch,raw_score,chance_floor,best_other_probe,converged_with_more_budget,verdict
+Brienz,cnn2d,0.15133844398036966,7.666666666666667,0.1135,0.1735,0.7759,False,"GENUINE - unnormalized input does not train; claim convergence, not signal"
+Brienz,snn,0.27052314820894197,46.666666666666664,0.0944,0.1735,0.7759,False,"GENUINE - unnormalized input does not train; claim convergence, not signal"
+Brno,snn,0.2631938414438865,63.333333333333336,0.0975,0.051,0.6633,True,OPTIMIZATION ARTEFACT - recompute gain_over_raw against this run

@@ -1,0 +1,7 @@
+dataset,title,window_s,hop_s,cache_fs_hz,native_fs_hz,n_channels,channel_spacing_m,aperture_m,window_samples,bandpass_hz,task,task_type,n_classes
+Utah_2024,Utah FORGE April 2024,1.0,1.0,1000.0,4000.0,256,1.02,1305.6,1000,10-400,Microseismic event vs. background noise,binary,2
+DAS_10,DAS-10 environmental sound,1.0,1.0,5000.0,20000.0,10,,,5000,50-2e+03,Ten-class environmental sound classification,multiclass,10
+Brno,Brno / Czechia perimeter security DAS,2.0,1.0,1000.0,20000.0,128,1.0209523,130.6818944,2000,5-400,Multiclass classification of security-relevant activities,multiclass,10
+Xiamen,Xiamen railway DAS,2.0,1.0,4000.0,8000.0,1,,,8000,20-1.5e+03,Six-class railway-event classification,multiclass,6
+Brienz,Brienz rock-slope DAS,25.6,20.48,20.0,20.0,512,4.0,2048.0,512,1-9,Four-class event classification (class 2 = rockfall),multiclass,4
+Fin_Whale,Fin-whale DAS (MedSea / Svalbard / OOI South),5.0,2.5,100.0,200.0,256,4.08,8355.84,500,14-30,Fin-whale 20 Hz call vs. background,binary,2

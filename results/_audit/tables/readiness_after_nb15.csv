@@ -1,0 +1,5 @@
+rq,ready,detail
+RQ1 filtering,True,0 screening cells still missing
+RQ4 representation,True,Exp 3 covers the full shortlist
+RQ5 model sensitivity,True,report descriptively: models agree on the winning arm for 0 of 6 datasets; drop the Spearman table (n=3-4 by design)
+RQ2 normalization,True,raw baseline was an optimization artefact - recompute gain_over_raw

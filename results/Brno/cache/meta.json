@@ -1,0 +1,73 @@
+{
+  "key": "Brno",
+  "title": "Brno / Czechia perimeter security DAS",
+  "application": "Intrusion and perimeter security",
+  "task": "Multiclass classification of security-relevant activities",
+  "task_type": "multiclass",
+  "native_fs": 20000.0,
+  "cache_fs": 1000.0,
+  "n_channels": 128,
+  "win_sec": 2.0,
+  "hop_sec": 1.0,
+  "dx_m": 1.0209523,
+  "ch_step": 1,
+  "classes": [
+    "background",
+    "car",
+    "construction",
+    "fence",
+    "longboard",
+    "manipulation",
+    "openclose",
+    "regular",
+    "running",
+    "walk"
+  ],
+  "bandpass": [
+    5.0,
+    400.0
+  ],
+  "median_kernel_ms": 3.0,
+  "wavelet": "db4",
+  "wavelet_level": 4,
+  "image_shape": [
+    128,
+    256
+  ],
+  "spatial": true,
+  "max_windows": 4000,
+  "max_per_class": 500,
+  "group_field": "group_id",
+  "session_field": "session_id",
+  "location_field": "location_id",
+  "has_time": true,
+  "has_session": true,
+  "has_location": true,
+  "event_classes": [
+    "car",
+    "construction",
+    "fence",
+    "longboard",
+    "manipulation",
+    "openclose",
+    "regular",
+    "running",
+    "walk"
+  ],
+  "background_classes": [
+    "background"
+  ],
+  "notes": "Spatial aperture is 128 channels (~131 m) centred on the annotated event channel; background windows use aperture centres drawn from a fixed grid on the same recordings. Group id = annotated event instance (curveN). Session id = recording file, location id = site prefix in the file name.",
+  "win_samples": 2000,
+  "n_classes": 10,
+  "aperture_m": 130.6818944,
+  "n_windows": 1460,
+  "window_shape": [
+    128,
+    2000
+  ],
+  "built_with": "das_bench.cache.WindowWriter",
+  "segmentation_rule": "2.0 s windows, 1.0 s hop, 128-channel aperture (~131 m) centred on the annotated event channel and tracking the annotation polyline; background windows drawn from mask-free regions of the same recordings; 20 kHz -> 1 kHz ingest decimation. Group id = annotated event instance.",
+  "ingest_fix": "Rebuilt for revision 1 (revision1/r1_ingest_fix.py): the windows of the original cache, in the same order, downsampled with demean=True (each channel's mean removed before the anti-aliasing filter and added back after it). Windows of files with an integer downsampling ratio were read with 1.0 s margins on each side (point reflection where the file ends), downsampled as one segment, and cut out afterwards.",
+  "source_cache": ".\\Results\\Brno\\cache"
+}

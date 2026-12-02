@@ -1,0 +1,58 @@
+{
+  "key": "Fin_Whale",
+  "title": "Fin-whale DAS (MedSea / Svalbard / OOI South)",
+  "application": "Marine bioacoustics",
+  "task": "Fin-whale 20 Hz call vs. background",
+  "task_type": "binary",
+  "native_fs": 200.0,
+  "cache_fs": 100.0,
+  "n_channels": 256,
+  "win_sec": 5.0,
+  "hop_sec": 2.5,
+  "dx_m": 4.08,
+  "ch_step": 8,
+  "classes": [
+    "background",
+    "fin_whale_call"
+  ],
+  "bandpass": [
+    14.0,
+    30.0
+  ],
+  "median_kernel_ms": 50.0,
+  "wavelet": "db4",
+  "wavelet_level": 3,
+  "image_shape": [
+    128,
+    256
+  ],
+  "spatial": true,
+  "max_windows": 3000,
+  "max_per_class": null,
+  "group_field": "group_id",
+  "session_field": "session_id",
+  "location_field": "location_id",
+  "has_time": true,
+  "has_session": true,
+  "has_location": true,
+  "event_classes": [
+    "fin_whale_call"
+  ],
+  "background_classes": [
+    "background"
+  ],
+  "notes": "Only four data files exist across three deployments, and the annotations give a single call per file (apex, offset, start time). Window labels are therefore derived from the theoretical time-of-arrival hyperbola t(x) = t0 + sqrt(offset^2 + (x-apex)^2)/c with c=1490 m/s and a 30 m whale depth, exactly as in the source annotation procedure. Labels are weak; this is reported as a limitation. Group/session/location id = deployment.",
+  "win_samples": 500,
+  "n_classes": 2,
+  "aperture_m": 8355.84,
+  "n_windows": 805,
+  "window_shape": [
+    256,
+    500
+  ],
+  "built_with": "das_bench.cache.WindowWriter",
+  "segmentation_rule": "5.0 s windows with a 2.5 s hop and a 256-channel aperture stepped by 64 channels over the deployment's selected channel range; every site resampled to a common 100 Hz. Labels derived from the theoretical time-of-arrival hyperbola of the single annotated call per file (c = 1490 m/s, whale depth 30 m); ambiguous windows dropped.",
+  "label_caveat": "Weak labels: one annotated call per file, three deployments.",
+  "ingest_fix": "Rebuilt for revision 1 (revision1/r1_ingest_fix.py): the windows of the original cache, in the same order, downsampled with demean=True (each channel's mean removed before the anti-aliasing filter and added back after it). Windows of files with an integer downsampling ratio were read with 1.0 s margins on each side (point reflection where the file ends), downsampled as one segment, and cut out afterwards.",
+  "source_cache": ".\\Results\\Fin_Whale\\cache"
+}

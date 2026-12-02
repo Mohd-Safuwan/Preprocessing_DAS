@@ -1,0 +1,7 @@
+dataset,raw_baseline,no_filtering,no_normalization,no_representation,full,contribution_filtering,contribution_normalization,contribution_representation,total_gain_over_raw
+Brienz,0.1135,0.9144,0.1053,0.8427,0.8427,-0.0717,0.7374,0.0,0.7292
+Brno,0.6633,0.6582,0.7801,0.6625,0.6625,0.0043,-0.1176,0.0,-0.0008
+DAS_10,0.3317,0.7889,0.7649,0.6181,0.7796,-0.0093,0.0147,0.1615,0.4479
+Fin_Whale,0.4984,0.6056,0.5113,0.6167,0.6167,0.0111,0.1054,0.0,0.1183
+Utah_2024,0.9998,1.0,0.9963,0.9997,0.9999,-0.0001,0.0035,0.0002,0.0001
+Xiamen,0.8939,0.8778,0.8852,0.8527,0.8527,-0.0251,-0.0326,0.0,-0.0413

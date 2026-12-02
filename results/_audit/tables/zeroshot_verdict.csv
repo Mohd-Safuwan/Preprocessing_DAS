@@ -1,0 +1,7 @@
+target,source_heldout_roc_auc,target_roc_auc,verdict
+Brienz,0.9602382802382802,0.6065434027777777,"source model healthy, target weak - genuine poor transfer"
+Brno,0.9602211035435791,0.7865920000000001,"source model healthy, target weak - genuine poor transfer"
+DAS_10,0.9554262926292628,0.30668066666666666,"source model healthy, target inverted - genuine negative transfer"
+Fin_Whale,0.9722880198634388,0.2849603924745702,"source model healthy, target inverted - genuine negative transfer"
+Utah_2024,0.9471128479092469,0.6041153333333332,"source model healthy, target weak - genuine poor transfer"
+Xiamen,0.934869871351956,0.3371826666666667,"source model healthy, target inverted - genuine negative transfer"

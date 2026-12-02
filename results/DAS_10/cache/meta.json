@@ -1,0 +1,71 @@
+{
+  "key": "DAS_10",
+  "title": "DAS-10 environmental sound",
+  "application": "Environmental sound sensing",
+  "task": "Ten-class environmental sound classification",
+  "task_type": "multiclass",
+  "native_fs": 20000.0,
+  "cache_fs": 5000.0,
+  "n_channels": 10,
+  "win_sec": 1.0,
+  "hop_sec": 1.0,
+  "dx_m": null,
+  "ch_step": 1,
+  "classes": [
+    "background",
+    "chainsaw",
+    "door_wood_knock",
+    "drilling",
+    "glass_breaking",
+    "hand_saw",
+    "jackhammer",
+    "rain",
+    "thunderstorm",
+    "train"
+  ],
+  "bandpass": [
+    50.0,
+    2000.0
+  ],
+  "median_kernel_ms": 1.0,
+  "wavelet": "db6",
+  "wavelet_level": 5,
+  "image_shape": [
+    128,
+    256
+  ],
+  "spatial": true,
+  "max_windows": 10000,
+  "max_per_class": 1000,
+  "group_field": "group_id",
+  "session_field": "session_id",
+  "location_field": "location_id",
+  "has_time": false,
+  "has_session": false,
+  "has_location": false,
+  "event_classes": [
+    "chainsaw",
+    "door_wood_knock",
+    "drilling",
+    "glass_breaking",
+    "hand_saw",
+    "jackhammer",
+    "rain",
+    "thunderstorm",
+    "train"
+  ],
+  "background_classes": [
+    "background"
+  ],
+  "notes": "SAMPLING RATE ASSUMED (native_fs=20 kHz, 5 s clips): the .mat files carry no metadata. Notebook 01 plots the PSD so the assumption can be checked. Group id = source file, so the five windows cut from one clip stay together.",
+  "win_samples": 5000,
+  "n_classes": 10,
+  "aperture_m": null,
+  "n_windows": 10000,
+  "window_shape": [
+    10,
+    5000
+  ],
+  "built_with": "das_bench.cache.WindowWriter",
+  "segmentation_rule": "Native 5 s clips cut into five non-overlapping 1.0 s windows; all 10 channels retained; 20 kHz -> 5 kHz anti-aliased ingest decimation. Group id = source clip."
+}

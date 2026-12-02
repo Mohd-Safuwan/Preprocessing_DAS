@@ -1,0 +1,43 @@
+experiment,dataset,expected_runs,actual_runs,complete,note
+1 screening,Utah_2024,90,90,True,
+1 screening,DAS_10,90,90,True,
+1 screening,Brno,90,90,True,
+1 screening,Xiamen,90,90,True,
+1 screening,Brienz,90,90,True,
+1 screening,Fin_Whale,90,90,True,
+2 splits,Utah_2024,0,64,,"protocols: cross_session, group_aware, random, temporal"
+2 splits,DAS_10,0,48,,"protocols: group_aware, random"
+2 splits,Brno,0,76,,"protocols: cross_location, cross_session, group_aware, random, temporal"
+2 splits,Xiamen,0,48,,"protocols: group_aware, random"
+2 splits,Brienz,0,64,,"protocols: cross_session, group_aware, random, temporal"
+2 splits,Fin_Whale,0,76,,"protocols: cross_location, cross_session, group_aware, random, temporal"
+3 representation,Utah_2024,36,36,True,"pipelines evaluated: F0|N3, F1|N3, F2|N3 (shortlist had 4)"
+3 representation,DAS_10,36,36,True,"pipelines evaluated: F0|N3, F2|N3, F3|N3 (shortlist had 4)"
+3 representation,Brno,36,12,False,pipelines evaluated: F2|N3 (shortlist had 4)
+3 representation,Xiamen,36,36,True,"pipelines evaluated: F0|N1, F0|N4, F3|N1 (shortlist had 4)"
+3 representation,Brienz,36,36,True,"pipelines evaluated: F0|N2, F2|N2, F2|N3 (shortlist had 4)"
+3 representation,Fin_Whale,36,12,False,pipelines evaluated: F4|N3 (shortlist had 4)
+4 models,Utah_2024,48,48,True,"arms: best_filter_norm, best_representation, raw_baseline, stable_cross_dataset"
+4 models,DAS_10,48,48,True,"arms: best_filter_norm, best_representation, raw_baseline, stable_cross_dataset"
+4 models,Brno,48,24,False,"arms: best_filter_norm, raw_baseline"
+4 models,Xiamen,48,48,True,"arms: best_filter_norm, best_representation, raw_baseline, stable_cross_dataset"
+4 models,Brienz,48,36,False,"arms: best_filter_norm, raw_baseline, stable_cross_dataset"
+4 models,Fin_Whale,48,34,False,"arms: best_filter_norm, raw_baseline, stable_cross_dataset"
+5 robustness,Utah_2024,0,264,,corruptions: 8
+9 ablation,Utah_2024,15,15,True,
+10 efficiency,Utah_2024,0,15,,
+5 robustness,DAS_10,0,264,,corruptions: 8
+9 ablation,DAS_10,15,15,True,
+10 efficiency,DAS_10,0,15,,
+5 robustness,Brno,0,264,,corruptions: 8
+9 ablation,Brno,15,15,True,
+10 efficiency,Brno,0,15,,
+5 robustness,Xiamen,0,156,,corruptions: 5
+9 ablation,Xiamen,15,24,True,
+10 efficiency,Xiamen,0,15,,
+5 robustness,Brienz,0,264,,corruptions: 8
+9 ablation,Brienz,15,15,True,
+10 efficiency,Brienz,0,15,,
+5 robustness,Fin_Whale,0,198,,corruptions: 8
+9 ablation,Fin_Whale,15,15,True,
+10 efficiency,Fin_Whale,0,15,,

@@ -1,0 +1,83 @@
+rerun on NVIDIA GeForce RTX 4060 Laptop GPU | torch 2.11.0+cu128 | 81 jobs -> .\Results\_revision1
+[ 1/81] Xiamen    F0|N0 R2 cnn2d seed 0 (table6)  macro_f1=0.8750  best_epoch=24  35s
+[ 2/81] Xiamen    F0|N1 R2 cnn2d seed 0 (table6)  macro_f1=0.8957  best_epoch=27  34s
+[ 3/81] Xiamen    F0|N4 R2 cnn2d seed 0 (table6)  macro_f1=0.8668  best_epoch=23  34s
+[ 4/81] Xiamen    F3|N1 R2 cnn2d seed 0 (table6)  macro_f1=0.8384  best_epoch=16  31s
+[ 5/81] Xiamen    F0|N1 R1 cnn1d seed 0 (recommended)  macro_f1=0.8450  best_epoch=16  6s
+[ 6/81] Xiamen    F0|N0 R2 cnn2d seed 1 (table6)  macro_f1=0.9154  best_epoch=24  34s
+[ 7/81] Xiamen    F0|N1 R2 cnn2d seed 1 (table6)  macro_f1=0.9154  best_epoch=24  34s
+[ 8/81] Xiamen    F0|N4 R2 cnn2d seed 1 (table6)  macro_f1=0.8771  best_epoch=14  27s
+[ 9/81] Xiamen    F3|N1 R2 cnn2d seed 1 (table6)  macro_f1=0.8838  best_epoch=14  28s
+[10/81] Xiamen    F0|N1 R1 cnn1d seed 1 (recommended)  macro_f1=0.8284  best_epoch=9  3s
+[11/81] Xiamen    F0|N0 R2 cnn2d seed 2 (table6)  macro_f1=0.8964  best_epoch=29  33s
+[12/81] Xiamen    F0|N1 R2 cnn2d seed 2 (table6)  macro_f1=0.8964  best_epoch=29  33s
+[13/81] Xiamen    F0|N4 R2 cnn2d seed 2 (table6)  macro_f1=0.8759  best_epoch=25  34s
+[14/81] Xiamen    F3|N1 R2 cnn2d seed 2 (table6)  macro_f1=0.7777  best_epoch=6  20s
+[15/81] Xiamen    F0|N1 R1 cnn1d seed 2 (recommended)  macro_f1=0.8723  best_epoch=20  5s
+[16/81] Fin_Whale F0|N0 R2 cnn2d seed 0 (table6)  auprc=0.5497  best_epoch=15  7s
+[17/81] Fin_Whale F3|N3 R2 cnn2d seed 0 (table6)  auprc=0.7082  best_epoch=29  12s
+[18/81] Fin_Whale F2|N3 R2 cnn2d seed 0 (table6)  auprc=0.7422  best_epoch=29  11s
+[19/81] Fin_Whale F0|N3 R2 cnn2d seed 0 (table6)  auprc=0.7596  best_epoch=29  9s
+[20/81] Fin_Whale F0|N0 R2 cnn2d seed 1 (table6)  auprc=0.5555  best_epoch=13  6s
+[21/81] Fin_Whale F3|N3 R2 cnn2d seed 1 (table6)  auprc=0.7291  best_epoch=28  12s
+[22/81] Fin_Whale F2|N3 R2 cnn2d seed 1 (table6)  auprc=0.7320  best_epoch=28  11s
+[23/81] Fin_Whale F0|N3 R2 cnn2d seed 1 (table6)  auprc=0.7009  best_epoch=28  8s
+[24/81] Fin_Whale F0|N0 R2 cnn2d seed 2 (table6)  auprc=0.5524  best_epoch=19  8s
+[25/81] Fin_Whale F3|N3 R2 cnn2d seed 2 (table6)  auprc=0.7575  best_epoch=27  12s
+[26/81] Fin_Whale F2|N3 R2 cnn2d seed 2 (table6)  auprc=0.7684  best_epoch=25  11s
+[27/81] Fin_Whale F0|N3 R2 cnn2d seed 2 (table6)  auprc=0.7400  best_epoch=27  9s
+[28/81] Brienz    F0|N0 R2 cnn2d seed 0 (table6)  macro_f1=0.2617  best_epoch=3  11s
+[29/81] Brienz    F0|N2 R2 cnn2d seed 0 (table6)  macro_f1=0.9396  best_epoch=28  21s
+[30/81] Brienz    F2|N2 R2 cnn2d seed 0 (table6)  macro_f1=0.9062  best_epoch=28  32s
+[31/81] Brienz    F2|N3 R2 cnn2d seed 0 (table6)  macro_f1=0.9221  best_epoch=15  29s
+[32/81] Brienz    F0|N0 R2 cnn2d seed 1 (table6)  macro_f1=0.1923  best_epoch=3  10s
+[33/81] Brienz    F0|N2 R2 cnn2d seed 1 (table6)  macro_f1=0.9419  best_epoch=29  20s
+[34/81] Brienz    F2|N2 R2 cnn2d seed 1 (table6)  macro_f1=0.9226  best_epoch=29  31s
+[35/81] Brienz    F2|N3 R2 cnn2d seed 1 (table6)  macro_f1=0.8275  best_epoch=11  26s
+[36/81] Brienz    F0|N0 R2 cnn2d seed 2 (table6)  macro_f1=0.0434  best_epoch=0  8s
+[37/81] Brienz    F0|N2 R2 cnn2d seed 2 (table6)  macro_f1=0.9562  best_epoch=24  20s
+[38/81] Brienz    F2|N2 R2 cnn2d seed 2 (table6)  macro_f1=0.9286  best_epoch=28  31s
+[39/81] Brienz    F2|N3 R2 cnn2d seed 2 (table6)  macro_f1=0.9449  best_epoch=10  26s
+[40/81] Brno      F0|N0 R2 cnn2d seed 0 (table6)  macro_f1=0.8451  best_epoch=21  17s
+[41/81] Brno      F1|N2 R2 cnn2d seed 0 (table6)  macro_f1=0.6438  best_epoch=25  23s
+[42/81] Brno      F1|N0 R2 cnn2d seed 0 (table6)  macro_f1=0.6144  best_epoch=26  21s
+[43/81] Brno      F1|N1 R2 cnn2d seed 0 (table6)  macro_f1=0.6311  best_epoch=26  27s
+[44/81] Brno      F0|N0 R2 cnn2d seed 1 (table6)  macro_f1=0.7228  best_epoch=11  11s
+[45/81] Brno      F1|N2 R2 cnn2d seed 1 (table6)  macro_f1=0.6596  best_epoch=27  23s
+[46/81] Brno      F1|N0 R2 cnn2d seed 1 (table6)  macro_f1=0.6323  best_epoch=27  21s
+[47/81] Brno      F1|N1 R2 cnn2d seed 1 (table6)  macro_f1=0.6323  best_epoch=27  27s
+[48/81] Brno      F0|N0 R2 cnn2d seed 2 (table6)  macro_f1=0.7357  best_epoch=11  11s
+[49/81] Brno      F1|N2 R2 cnn2d seed 2 (table6)  macro_f1=0.6386  best_epoch=19  22s
+[50/81] Brno      F1|N0 R2 cnn2d seed 2 (table6)  macro_f1=0.6414  best_epoch=26  21s
+[51/81] Brno      F1|N1 R2 cnn2d seed 2 (table6)  macro_f1=0.6447  best_epoch=29  26s
+[52/81] DAS_10    F0|N0 R2 cnn2d seed 0 (table6)  macro_f1=0.4452  best_epoch=25  102s
+[53/81] DAS_10    F0|N3 R2 cnn2d seed 0 (table6)  macro_f1=0.6463  best_epoch=29  102s
+[54/81] DAS_10    F3|N3 R2 cnn2d seed 0 (table6)  macro_f1=0.5925  best_epoch=27  117s
+[55/81] DAS_10    F2|N3 R2 cnn2d seed 0 (table6)  macro_f1=0.6373  best_epoch=29  121s
+[56/81] DAS_10    F0|N3 R3 cnn2d seed 0 (recommended)  macro_f1=0.7726  best_epoch=28  103s
+[57/81] DAS_10    F0|N0 R2 cnn2d seed 1 (table6)  macro_f1=0.3456  best_epoch=10  67s
+[58/81] DAS_10    F0|N3 R2 cnn2d seed 1 (table6)  macro_f1=0.6388  best_epoch=28  101s
+[59/81] DAS_10    F3|N3 R2 cnn2d seed 1 (table6)  macro_f1=0.6008  best_epoch=29  118s
+[60/81] DAS_10    F2|N3 R2 cnn2d seed 1 (table6)  macro_f1=0.6273  best_epoch=29  126s
+[61/81] DAS_10    F0|N3 R3 cnn2d seed 1 (recommended)  macro_f1=0.7675  best_epoch=28  105s
+[62/81] DAS_10    F0|N0 R2 cnn2d seed 2 (table6)  macro_f1=0.3483  best_epoch=9  66s
+[63/81] DAS_10    F0|N3 R2 cnn2d seed 2 (table6)  macro_f1=0.6470  best_epoch=28  102s
+[64/81] DAS_10    F3|N3 R2 cnn2d seed 2 (table6)  macro_f1=0.5991  best_epoch=29  117s
+[65/81] DAS_10    F2|N3 R2 cnn2d seed 2 (table6)  macro_f1=0.6364  best_epoch=28  121s
+[66/81] DAS_10    F0|N3 R3 cnn2d seed 2 (recommended)  macro_f1=0.7687  best_epoch=27  105s
+[67/81] Utah_2024 F0|N0 R2 cnn2d seed 0 (table6)  auprc=0.9997  best_epoch=16  34s
+[68/81] Utah_2024 F0|N3 R2 cnn2d seed 0 (table6)  auprc=0.9993  best_epoch=6  28s
+[69/81] Utah_2024 F2|N3 R2 cnn2d seed 0 (table6)  auprc=0.9986  best_epoch=4  50s
+[70/81] Utah_2024 F1|N3 R2 cnn2d seed 0 (table6)  auprc=0.9997  best_epoch=15  46s
+[71/81] Utah_2024 F0|N3 R1 cnn1d seed 0 (recommended)  auprc=0.9999  best_epoch=4  8s
+[72/81] Utah_2024 F0|N0 R2 cnn2d seed 1 (table6)  auprc=0.9997  best_epoch=16  29s
+[73/81] Utah_2024 F0|N3 R2 cnn2d seed 1 (table6)  auprc=0.9989  best_epoch=13  30s
+[74/81] Utah_2024 F2|N3 R2 cnn2d seed 1 (table6)  auprc=0.9990  best_epoch=15  56s
+[75/81] Utah_2024 F1|N3 R2 cnn2d seed 1 (table6)  auprc=0.9994  best_epoch=7  37s
+[76/81] Utah_2024 F0|N3 R1 cnn1d seed 1 (recommended)  auprc=0.9992  best_epoch=11  9s
+[77/81] Utah_2024 F0|N0 R2 cnn2d seed 2 (table6)  auprc=0.9997  best_epoch=12  25s
+[78/81] Utah_2024 F0|N3 R2 cnn2d seed 2 (table6)  auprc=0.9987  best_epoch=18  34s
+[79/81] Utah_2024 F2|N3 R2 cnn2d seed 2 (table6)  auprc=0.9987  best_epoch=12  53s
+[80/81] Utah_2024 F1|N3 R2 cnn2d seed 2 (table6)  auprc=0.9992  best_epoch=10  40s
+[81/81] Utah_2024 F0|N3 R1 cnn1d seed 2 (recommended)  auprc=0.9999  best_epoch=16  10s
+all jobs finished in 51.5 min

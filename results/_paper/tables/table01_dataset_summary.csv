@@ -1,0 +1,7 @@
+dataset,title,application,task,task_type,n_classes,n_files,total_gb
+Utah_2024,Utah FORGE April 2024,Geothermal / subsurface microseismic monitoring,Microseismic event vs. background noise,binary,2,5866,142.53582224000002
+DAS_10,DAS-10 environmental sound,Environmental sound sensing,Ten-class environmental sound classification,multiclass,10,2000,8.000367999999998
+Brno,Brno / Czechia perimeter security DAS,Intrusion and perimeter security,Multiclass classification of security-relevant activities,multiclass,10,16,47.125810697
+Xiamen,Xiamen railway DAS,Railway and transportation monitoring,Six-class railway-event classification,multiclass,6,716,0.8016542640000001
+Brienz,Brienz rock-slope DAS,Rock-slope failure and natural hazards,Four-class event classification (class 2 = rockfall),multiclass,4,12873,158.26251571199998
+Fin_Whale,Fin-whale DAS (MedSea / Svalbard / OOI South),Marine bioacoustics,Fin-whale 20 Hz call vs. background,binary,2,3,1.649412358

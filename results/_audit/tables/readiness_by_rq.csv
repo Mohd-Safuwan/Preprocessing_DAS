@@ -1,0 +1,10 @@
+rq,status,basis,action
+RQ1 filtering,ready,"Exp 1 complete on 5 of 6 datasets (fin whale missing F1|N4, F4|N4)","state the two missing cells, or re-run them"
+RQ2 normalization,BLOCKED,Exp 1 + Exp 9; the normalization effect is inseparable from 2-D CNN convergence on the raw arm,"frame as an optimization requirement, or re-run raw with a converging probe as reference"
+RQ3 splitting,ready,"Exp 2 complete; random-vs-group inflation is large and consistent (Brno +52%, Xiamen +8-23%)",strongest result in the study - write it
+RQ4 representation,BLOCKED,Exp 3 ran 1 of 3 shortlisted pipelines per dataset,"re-run notebook 05 over the full shortlist, or narrow the claim to 'for the best pipeline per dataset'"
+RQ5 model sensitivity,BLOCKED,Exp 4 has 3 of 4 arms on 4 of 6 datasets; Spearman is computed over 3-4 points,"add the best_representation arm, or report agreement descriptively without correlations"
+RQ6 robustness,ready,"Exp 5 complete, incl. dataset-specific stress tests (Xiamen limited to 5 corruptions by its single channel)",write it; note why Xiamen has no channel corruptions
+RQ7 consistency + transfer,ready,Exp 7 ranking is fine; the significance testing behind it was a 3-seed t-test with 0 of 35 significant,use section 3 of this notebook as the confirmatory analysis
+RQ7b zero-shot,ready,"4 of 6 targets below chance, 1 at ROC-AUC 0.09, 3 collapsed onto one class",resolve with section 4 before reporting; do not publish as-is
+RQ8 protocol,BLOCKED,"Table 17 exists but inherits RQ2, RQ4 and RQ7b",finalize after the above are resolved

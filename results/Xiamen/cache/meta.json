@@ -1,0 +1,64 @@
+{
+  "key": "Xiamen",
+  "title": "Xiamen railway DAS",
+  "application": "Railway and transportation monitoring",
+  "task": "Six-class railway-event classification",
+  "task_type": "multiclass",
+  "native_fs": 8000.0,
+  "cache_fs": 4000.0,
+  "n_channels": 1,
+  "win_sec": 2.0,
+  "hop_sec": 1.0,
+  "dx_m": null,
+  "ch_step": 1,
+  "classes": [
+    "Background_Noise",
+    "Cable_Deployment",
+    "Drilling",
+    "Rolling",
+    "Tapping",
+    "Train_Passing"
+  ],
+  "bandpass": [
+    20.0,
+    1500.0
+  ],
+  "median_kernel_ms": 1.0,
+  "wavelet": "db6",
+  "wavelet_level": 5,
+  "image_shape": [
+    128,
+    256
+  ],
+  "spatial": false,
+  "max_windows": 8000,
+  "max_per_class": 1500,
+  "group_field": "group_id",
+  "session_field": "session_id",
+  "location_field": "location_id",
+  "has_time": false,
+  "has_session": false,
+  "has_location": false,
+  "event_classes": [
+    "Cable_Deployment",
+    "Drilling",
+    "Rolling",
+    "Tapping",
+    "Train_Passing"
+  ],
+  "background_classes": [
+    "Background_Noise"
+  ],
+  "notes": "SINGLE CHANNEL dataset: the released .mat files contain one extracted trace, not a channel gather. Consequences that are reported with every result: N3 (channel-wise z) is mathematically identical to N2, and R2 (time-channel image) is replaced by a frame-stacked pseudo-image. Group id = source file.",
+  "win_samples": 8000,
+  "n_classes": 6,
+  "aperture_m": null,
+  "n_windows": 3464,
+  "window_shape": [
+    1,
+    8000
+  ],
+  "built_with": "das_bench.cache.WindowWriter",
+  "segmentation_rule": "2.0 s windows with a 1.0 s hop over each released trace; 8 kHz -> 4 kHz ingest decimation. Single channel: the archive distributes one extracted trace per event, not a channel gather. Group id = source file.",
+  "single_channel_caveat": "N3 (channel-wise z-score) is mathematically identical to N2 here, and R2 (time-channel image) is replaced by a frame-stacked pseudo-image."
+}

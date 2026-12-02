@@ -1,0 +1,454 @@
+{
+  "project_root": ".",
+  "dataset_root": ".\\Datasets",
+  "results_root": ".\\Results",
+  "smoke_test": false,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "train": {
+    "epochs": 30,
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "patience": 8,
+    "max_train_minutes": 12.0,
+    "amp": true
+  },
+  "filters": {
+    "F0": "Raw (frozen ingest conditioning only)",
+    "F1": "Domain-specific bandpass",
+    "F2": "Median filtering / despiking",
+    "F3": "Wavelet denoising",
+    "F4": "Bandpass + wavelet denoising"
+  },
+  "normalizers": {
+    "N0": "No normalization",
+    "N1": "Training-global z-score",
+    "N2": "Record-wise z-score",
+    "N3": "Channel-wise temporal z-score",
+    "N4": "Robust median/MAD scaling (record-wise)",
+    "N5": "Min-max scaling (record-wise)"
+  },
+  "representations": {
+    "R1": "Multichannel 1-D signal",
+    "R2": "2-D time-channel image",
+    "R3": "Short-time Fourier transform",
+    "R4": "Continuous wavelet transform"
+  },
+  "models": {
+    "cnn1d": "Compact 1-D CNN",
+    "cnn2d": "Compact 2-D CNN",
+    "tree": "Gradient-boosted trees (XGBoost if available, else HistGradientBoosting)",
+    "snn": "Compact spiking neural network (LIF, surrogate gradient)"
+  },
+  "split_ratios": {
+    "R1_60_20_20": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "R2_70_15_15": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "R3_80_10_10": [
+      0.8,
+      0.1,
+      0.1
+    ]
+  },
+  "split_protocols": [
+    "group_aware",
+    "random",
+    "temporal",
+    "cross_session",
+    "cross_location",
+    "grouped_cv"
+  ],
+  "corruptions": {
+    "gaussian_noise": {
+      "levels": [
+        0.1,
+        0.3,
+        1.0
+      ],
+      "unit": "x signal RMS"
+    },
+    "impulsive_noise": {
+      "levels": [
+        0.001,
+        0.005,
+        0.02
+      ],
+      "unit": "fraction of samples"
+    },
+    "channel_dropout": {
+      "levels": [
+        0.05,
+        0.15,
+        0.35
+      ],
+      "unit": "fraction of channels"
+    },
+    "channel_mask": {
+      "levels": [
+        0.05,
+        0.15,
+        0.35
+      ],
+      "unit": "contiguous fraction"
+    },
+    "amplitude_scale": {
+      "levels": [
+        0.2,
+        0.5,
+        1.0
+      ],
+      "unit": "log-uniform +/- decades"
+    },
+    "narrowband_interf": {
+      "levels": [
+        0.1,
+        0.3,
+        1.0
+      ],
+      "unit": "x signal RMS"
+    }
+  },
+  "datasets": {
+    "Utah_2024": {
+      "key": "Utah_2024",
+      "title": "Utah FORGE April 2024",
+      "application": "Geothermal / subsurface microseismic monitoring",
+      "task": "Microseismic event vs. background noise",
+      "task_type": "binary",
+      "native_fs": 4000.0,
+      "cache_fs": 1000.0,
+      "n_channels": 256,
+      "win_sec": 1.0,
+      "hop_sec": 1.0,
+      "dx_m": 1.02,
+      "ch_step": 5,
+      "classes": [
+        "noise",
+        "microseismic"
+      ],
+      "bandpass": [
+        10.0,
+        400.0
+      ],
+      "median_kernel_ms": 3.0,
+      "wavelet": "db4",
+      "wavelet_level": 4,
+      "image_shape": [
+        128,
+        256
+      ],
+      "spatial": true,
+      "max_windows": 4000,
+      "max_per_class": 1500,
+      "group_field": "group_id",
+      "session_field": "session_id",
+      "location_field": "location_id",
+      "has_time": true,
+      "has_session": true,
+      "has_location": false,
+      "event_classes": [
+        "microseismic"
+      ],
+      "background_classes": [
+        "noise"
+      ],
+      "notes": "SEG-Y is little-endian; parsed with a manual reader. Event files carry 500 ms of pre-event context (pre0500ms). Group id = event id for events and parent continuous recording for noise segments.",
+      "win_samples": 1000,
+      "n_classes": 2,
+      "aperture_m": 1305.6
+    },
+    "DAS_10": {
+      "key": "DAS_10",
+      "title": "DAS-10 environmental sound",
+      "application": "Environmental sound sensing",
+      "task": "Ten-class environmental sound classification",
+      "task_type": "multiclass",
+      "native_fs": 20000.0,
+      "cache_fs": 5000.0,
+      "n_channels": 10,
+      "win_sec": 1.0,
+      "hop_sec": 1.0,
+      "dx_m": null,
+      "ch_step": 1,
+      "classes": [
+        "background",
+        "chainsaw",
+        "door_wood_knock",
+        "drilling",
+        "glass_breaking",
+        "hand_saw",
+        "jackhammer",
+        "rain",
+        "thunderstorm",
+        "train"
+      ],
+      "bandpass": [
+        50.0,
+        2000.0
+      ],
+      "median_kernel_ms": 1.0,
+      "wavelet": "db6",
+      "wavelet_level": 5,
+      "image_shape": [
+        128,
+        256
+      ],
+      "spatial": true,
+      "max_windows": 10000,
+      "max_per_class": 1000,
+      "group_field": "group_id",
+      "session_field": "session_id",
+      "location_field": "location_id",
+      "has_time": false,
+      "has_session": false,
+      "has_location": false,
+      "event_classes": [
+        "chainsaw",
+        "door_wood_knock",
+        "drilling",
+        "glass_breaking",
+        "hand_saw",
+        "jackhammer",
+        "rain",
+        "thunderstorm",
+        "train"
+      ],
+      "background_classes": [
+        "background"
+      ],
+      "notes": "SAMPLING RATE ASSUMED (native_fs=20 kHz, 5 s clips): the .mat files carry no metadata. Notebook 01 plots the PSD so the assumption can be checked. Group id = source file, so the five windows cut from one clip stay together.",
+      "win_samples": 5000,
+      "n_classes": 10,
+      "aperture_m": null
+    },
+    "Brno": {
+      "key": "Brno",
+      "title": "Brno / Czechia perimeter security DAS",
+      "application": "Intrusion and perimeter security",
+      "task": "Multiclass classification of security-relevant activities",
+      "task_type": "multiclass",
+      "native_fs": 20000.0,
+      "cache_fs": 1000.0,
+      "n_channels": 128,
+      "win_sec": 2.0,
+      "hop_sec": 1.0,
+      "dx_m": 1.0209523,
+      "ch_step": 1,
+      "classes": [
+        "background",
+        "car",
+        "construction",
+        "fence",
+        "longboard",
+        "manipulation",
+        "openclose",
+        "regular",
+        "running",
+        "walk"
+      ],
+      "bandpass": [
+        5.0,
+        400.0
+      ],
+      "median_kernel_ms": 3.0,
+      "wavelet": "db4",
+      "wavelet_level": 4,
+      "image_shape": [
+        128,
+        256
+      ],
+      "spatial": true,
+      "max_windows": 4000,
+      "max_per_class": 500,
+      "group_field": "group_id",
+      "session_field": "session_id",
+      "location_field": "location_id",
+      "has_time": true,
+      "has_session": true,
+      "has_location": true,
+      "event_classes": [
+        "car",
+        "construction",
+        "fence",
+        "longboard",
+        "manipulation",
+        "openclose",
+        "regular",
+        "running",
+        "walk"
+      ],
+      "background_classes": [
+        "background"
+      ],
+      "notes": "Spatial aperture is 128 channels (~131 m) centred on the annotated event channel; background windows use aperture centres drawn from a fixed grid on the same recordings. Group id = annotated event instance (curveN). Session id = recording file, location id = site prefix in the file name.",
+      "win_samples": 2000,
+      "n_classes": 10,
+      "aperture_m": 130.6818944
+    },
+    "Xiamen": {
+      "key": "Xiamen",
+      "title": "Xiamen railway DAS",
+      "application": "Railway and transportation monitoring",
+      "task": "Six-class railway-event classification",
+      "task_type": "multiclass",
+      "native_fs": 8000.0,
+      "cache_fs": 4000.0,
+      "n_channels": 1,
+      "win_sec": 2.0,
+      "hop_sec": 1.0,
+      "dx_m": null,
+      "ch_step": 1,
+      "classes": [
+        "Background_Noise",
+        "Cable_Deployment",
+        "Drilling",
+        "Rolling",
+        "Tapping",
+        "Train_Passing"
+      ],
+      "bandpass": [
+        20.0,
+        1500.0
+      ],
+      "median_kernel_ms": 1.0,
+      "wavelet": "db6",
+      "wavelet_level": 5,
+      "image_shape": [
+        128,
+        256
+      ],
+      "spatial": false,
+      "max_windows": 8000,
+      "max_per_class": 1500,
+      "group_field": "group_id",
+      "session_field": "session_id",
+      "location_field": "location_id",
+      "has_time": false,
+      "has_session": false,
+      "has_location": false,
+      "event_classes": [
+        "Cable_Deployment",
+        "Drilling",
+        "Rolling",
+        "Tapping",
+        "Train_Passing"
+      ],
+      "background_classes": [
+        "Background_Noise"
+      ],
+      "notes": "SINGLE CHANNEL dataset: the released .mat files contain one extracted trace, not a channel gather. Consequences that are reported with every result: N3 (channel-wise z) is mathematically identical to N2, and R2 (time-channel image) is replaced by a frame-stacked pseudo-image. Group id = source file.",
+      "win_samples": 8000,
+      "n_classes": 6,
+      "aperture_m": null
+    },
+    "Brienz": {
+      "key": "Brienz",
+      "title": "Brienz rock-slope DAS",
+      "application": "Rock-slope failure and natural hazards",
+      "task": "Four-class event classification (class 2 = rockfall)",
+      "task_type": "multiclass",
+      "native_fs": 20.0,
+      "cache_fs": 20.0,
+      "n_channels": 512,
+      "win_sec": 25.6,
+      "hop_sec": 20.48,
+      "dx_m": 4.0,
+      "ch_step": 1,
+      "classes": [
+        "class0",
+        "class1",
+        "rockfall",
+        "class3"
+      ],
+      "bandpass": [
+        1.0,
+        9.0
+      ],
+      "median_kernel_ms": 150.0,
+      "wavelet": "db4",
+      "wavelet_level": 3,
+      "image_shape": [
+        128,
+        256
+      ],
+      "spatial": true,
+      "max_windows": 2000,
+      "max_per_class": null,
+      "group_field": "group_id",
+      "session_field": "session_id",
+      "location_field": "location_id",
+      "has_time": true,
+      "has_session": true,
+      "has_location": false,
+      "event_classes": [
+        "rockfall"
+      ],
+      "background_classes": [
+        "class0"
+      ],
+      "notes": "Segment grid is inherited from the original study and frozen: 512 samples (25.6 s) with a 409.6-sample (20.48 s) hop starting 2023-05-16 12:50:00 UTC, channels 200-711 (800-2844 m). Class 2 is the rockfall class validated against radar in the source publication. Group id = calendar day, session id = calendar day, so nothing from one acquisition day is split.",
+      "win_samples": 512,
+      "n_classes": 4,
+      "aperture_m": 2048.0
+    },
+    "Fin_Whale": {
+      "key": "Fin_Whale",
+      "title": "Fin-whale DAS (MedSea / Svalbard / OOI South)",
+      "application": "Marine bioacoustics",
+      "task": "Fin-whale 20 Hz call vs. background",
+      "task_type": "binary",
+      "native_fs": 200.0,
+      "cache_fs": 100.0,
+      "n_channels": 256,
+      "win_sec": 5.0,
+      "hop_sec": 2.5,
+      "dx_m": 4.08,
+      "ch_step": 8,
+      "classes": [
+        "background",
+        "fin_whale_call"
+      ],
+      "bandpass": [
+        14.0,
+        30.0
+      ],
+      "median_kernel_ms": 50.0,
+      "wavelet": "db4",
+      "wavelet_level": 3,
+      "image_shape": [
+        128,
+        256
+      ],
+      "spatial": true,
+      "max_windows": 3000,
+      "max_per_class": null,
+      "group_field": "group_id",
+      "session_field": "session_id",
+      "location_field": "location_id",
+      "has_time": true,
+      "has_session": true,
+      "has_location": true,
+      "event_classes": [
+        "fin_whale_call"
+      ],
+      "background_classes": [
+        "background"
+      ],
+      "notes": "Only four data files exist across three deployments, and the annotations give a single call per file (apex, offset, start time). Window labels are therefore derived from the theoretical time-of-arrival hyperbola t(x) = t0 + sqrt(offset^2 + (x-apex)^2)/c with c=1490 m/s and a 30 m whale depth, exactly as in the source annotation procedure. Labels are weak; this is reported as a limitation. Group/session/location id = deployment.",
+      "win_samples": 500,
+      "n_classes": 2,
+      "aperture_m": 8355.84
+    }
+  }
+}
